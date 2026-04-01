@@ -1,0 +1,52 @@
+{
+  "documents": [
+    {
+      "id": "doc_001",
+      "title": "Company Overview",
+      "content": "Acme Corporation is a leading provider of cloud-based enterprise solutions. Founded in 2015, we serve over 500 enterprise clients across 30 countries. Our mission is to empower businesses with intelligent automation tools that increase productivity and reduce operational costs.",
+      "category": "general"
+    },
+    {
+      "id": "doc_002",
+      "title": "Pricing Plans",
+      "content": "We offer three pricing tiers: Starter ($29/month) for small teams up to 5 users, Professional ($99/month) for teams up to 25 users with advanced analytics, and Enterprise (custom pricing) for organizations requiring unlimited users, dedicated support, and custom integrations.",
+      "category": "pricing"
+    },
+    {
+      "id": "doc_003",
+      "title": "Integration Capabilities",
+      "content": "Our platform integrates with popular tools including Salesforce, HubSpot, Slack, Microsoft Teams, Google Workspace, and Jira. We provide REST APIs and webhooks for custom integrations. All integrations support OAuth 2.0 authentication and real-time data synchronization.",
+      "category": "technical"
+    },
+    {
+      "id": "doc_004",
+      "title": "Data Security",
+      "content": "We maintain SOC 2 Type II certification and GDPR compliance. All data is encrypted at rest using AES-256 and in transit using TLS 1.3. We offer data residency options in US, EU, and APAC regions. Regular third-party security audits are conducted quarterly.",
+      "category": "security"
+    },
+    {
+      "id": "doc_005",
+      "title": "Support Services",
+      "content": "Professional and Enterprise customers receive 24/7 priority support with guaranteed 1-hour response time. Starter plan users have access to email support during business hours (9 AM - 6 PM EST) with up to 24-hour response time. All customers have access to our comprehensive knowledge base and community forums.",
+      "category": "support"
+    },
+    {
+      "id": "doc_006",
+      "title": "Getting Started",
+      "content": "To get started, sign up for a free 14-day trial at our website. No credit card is required. After registration, you can connect your first integration in under 5 minutes using our step-by-step setup wizard. Our onboarding team will reach out within 24 hours to schedule a personalized demo.",
+      "category": "onboarding"
+    },
+    {
+      "id": "doc_007",
+      "title": "API Documentation",
+      "content": "Our REST API follows OpenAPI 3.0 specification. Base URL for API calls is https://api.acme-corp.com/v1. Authentication is handled via API keys or OAuth 2.0 tokens. Rate limits are 1000 requests per minute for Professional and 10000 for Enterprise. Response format is JSON by default.",
+      "category": "technical"
+    },
+    {
+      "id": "doc_008",
+      "title": "Enterprise Features",
+      "content": "Enterprise customers receive dedicated account managers, custom SLA agreements with uptime guarantees, advanced security features including SSO/SAML support, custom model training, and on-premise deployment options. Enterprise contracts include quarterly business reviews and priority feature requests.",
+      "category": "enterprise"
+    }
+  ]
+}
